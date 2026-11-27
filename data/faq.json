@@ -1,0 +1,42 @@
+[
+  {
+    "id": "faq-versand",
+    "question": "Wie hoch sind die Versandkosten?",
+    "answer": "Innerhalb Deutschlands versenden wir ab 150 Euro Warenwert versandkostenfrei, darunter kostet der Versand pauschal 9,90 Euro."
+  },
+  {
+    "id": "faq-express",
+    "question": "Gibt es Expressversand?",
+    "answer": "Ja, Expressversand am nächsten Werktag ist bei Bestellung bis 12 Uhr für 24,90 Euro möglich, sofern der Artikel auf Lager ist."
+  },
+  {
+    "id": "faq-zeiten",
+    "question": "Wann ist der Ersatzteilservice erreichbar?",
+    "answer": "Der Ersatzteilservice ist Montag bis Freitag von 7:30 bis 16:30 Uhr erreichbar."
+  },
+  {
+    "id": "faq-rueckgabe",
+    "question": "Kann ich Ersatzteile zurückgeben?",
+    "answer": "Unbenutzte Ersatzteile in Originalverpackung können innerhalb von 30 Tagen zurückgegeben werden. Sonderanfertigungen sind ausgeschlossen."
+  },
+  {
+    "id": "faq-zahlung",
+    "question": "Welche Zahlungsarten gibt es?",
+    "answer": "Gewerbliche Kunden zahlen auf Rechnung mit 14 Tagen Zahlungsziel. Neukunden zahlen die erste Bestellung per Vorkasse."
+  },
+  {
+    "id": "faq-montage",
+    "question": "Bieten Sie Montage an?",
+    "answer": "Ja, unser Servicetechniker montiert Ersatzteile vor Ort. Termine vereinbaren wir über einen Rückruf."
+  },
+  {
+    "id": "faq-garantie",
+    "question": "Wie lange gilt die Gewährleistung?",
+    "answer": "Für Original-Ersatzteile gilt eine Gewährleistung von 12 Monaten ab Lieferung."
+  },
+  {
+    "id": "faq-zeichnung",
+    "question": "Kann ich ein Teil nach Zeichnung anfragen?",
+    "answer": "Sonderteile nach Zeichnung bieten wir auf Anfrage an. Dafür nehmen wir einen Rückrufwunsch auf und ein Techniker meldet sich."
+  }
+]

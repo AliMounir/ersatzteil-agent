@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+evals/results/
+*.tmp.ts
+
+# Persönliches Lernmaterial – bleibt lokal, gehört nicht ins Showcase-Repo
+LERNPFAD.md
+lernen/
+.DS_Store

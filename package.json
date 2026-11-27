@@ -1,0 +1,26 @@
+{
+  "name": "ersatzteil-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deutschsprachiger KI-Agent für Ersatzteilanfragen eines (fiktiven) Maschinenbau-Mittelständlers: Tool Calling, Hybrid-RAG, Evals mit Bestehensquoten (OpenAI Responses API).",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "data": "tsx scripts/generate-data.ts",
+    "embed": "tsx scripts/embed.ts",
+    "chat": "tsx src/chat.ts",
+    "eval": "tsx evals/run.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "openai": "^7.65.0"
+  }
+}

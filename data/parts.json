@@ -1,0 +1,6239 @@
+[
+  {
+    "articleNo": "A-1000",
+    "name": "Frässpindel-Spannzange Kompakt für Kantenschleifer KS-200",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 37.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 34.97
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 31.96
+      }
+    ],
+    "stock": 320,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1001",
+    "name": "Luftfilter Standard für CNC-Fräse CF-600",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.9
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.88
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1002",
+    "name": "Schleifband Standard für CNC-Fräse CF-600",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 18.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 17.3
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 15.81
+      }
+    ],
+    "stock": 183,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1003",
+    "name": "Kugellager Plus für CNC-Fräse CF-600",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.21
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.42
+      }
+    ],
+    "stock": 137,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1004",
+    "name": "Kugellager Pro für Bohrautomat BA-400",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.18
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.14
+      }
+    ],
+    "stock": 36,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1005",
+    "name": "Anschlagschiene HD für Kantenschleifer KS-200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 89.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 82.96
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 75.82
+      }
+    ],
+    "stock": 79,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1006",
+    "name": "Kugellager Standard für Acryl-Biegegerät AB-80",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 7.81
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.14
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1007",
+    "name": "Luftfilter Standard für Acryl-Biegegerät AB-80",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.6
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.35
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1008",
+    "name": "Schleifband Kompakt für Bohrautomat BA-400",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.69
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.43
+      }
+    ],
+    "stock": 89,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1009",
+    "name": "Dichtungssatz Plus für Kantenschleifer KS-200",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 18
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 16.74
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 15.3
+      }
+    ],
+    "stock": 71,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1010",
+    "name": "Heizstab Plus für Bohrautomat BA-400",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 87.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 81.1
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 74.12
+      }
+    ],
+    "stock": 328,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1011",
+    "name": "Schleifband Kompakt für Kantenschleifer KS-200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 17.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 16.28
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 14.88
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1012",
+    "name": "Spannbacke Standard für CNC-Fräse CF-600",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 22.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 20.74
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 18.96
+      }
+    ],
+    "stock": 205,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1013",
+    "name": "Zahnriemen HD für Acryl-Biegegerät AB-80",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 38.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 35.99
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 32.9
+      }
+    ],
+    "stock": 72,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1014",
+    "name": "Endschalter Standard für Acryl-Biegegerät AB-80",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 22.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 21.02
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 19.21
+      }
+    ],
+    "stock": 355,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1015",
+    "name": "Endschalter Kompakt für Bohrautomat BA-400",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 17.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 16.65
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 15.21
+      }
+    ],
+    "stock": 318,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1016",
+    "name": "Spannbacke Kompakt für CNC-Fräse CF-600",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 16.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.72
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 14.36
+      }
+    ],
+    "stock": 160,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1017",
+    "name": "Kugellager Standard für Acryl-Biegegerät AB-80",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 10.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.86
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.01
+      }
+    ],
+    "stock": 87,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1018",
+    "name": "Sägeblatt Plus für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 107.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 99.98
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 91.38
+      }
+    ],
+    "stock": 47,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1019",
+    "name": "Luftfilter Kompakt für Bohrautomat BA-400",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.21
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.42
+      }
+    ],
+    "stock": 318,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1020",
+    "name": "Heizstab Standard für Kantenschleifer KS-200",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 72.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 67.05
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 61.29
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1021",
+    "name": "Sägeblatt Plus für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 78
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 72.54
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 66.3
+      }
+    ],
+    "stock": 156,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1022",
+    "name": "Schleifband Standard für Bohrautomat BA-400",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.33
+      }
+    ],
+    "stock": 218,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1023",
+    "name": "Schleifband Plus für Kantenschleifer KS-200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.88
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.94
+      }
+    ],
+    "stock": 137,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1024",
+    "name": "Sägeblatt Pro für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 97.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 91.05
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 83.22
+      }
+    ],
+    "stock": 267,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1025",
+    "name": "Luftfilter Pro für Acryl-Biegegerät AB-80",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 16.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.16
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.86
+      }
+    ],
+    "stock": 222,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1026",
+    "name": "Näherungssensor Standard für Acryl-Biegegerät AB-80",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 48.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 45.29
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 41.4
+      }
+    ],
+    "stock": 122,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1027",
+    "name": "Frässpindel-Spannzange Standard für Acryl-Biegegerät AB-80",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 34.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 32.09
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 29.33
+      }
+    ],
+    "stock": 282,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1028",
+    "name": "Zahnriemen Kompakt für CNC-Fräse CF-600",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 27.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 25.39
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.21
+      }
+    ],
+    "stock": 262,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1029",
+    "name": "Kugellager Pro für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.65
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.56
+      }
+    ],
+    "stock": 66,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1030",
+    "name": "Anschlagschiene Plus für Plattensäge PS-3200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 94.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 87.89
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 80.33
+      }
+    ],
+    "stock": 138,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1031",
+    "name": "Zahnriemen Kompakt für CNC-Fräse CF-600",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 35.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 33.29
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 30.43
+      }
+    ],
+    "stock": 249,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1032",
+    "name": "Dichtungssatz Pro für CNC-Fräse CF-600",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.97
+      }
+    ],
+    "stock": 190,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1033",
+    "name": "Näherungssensor Standard für Acryl-Biegegerät AB-80",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 55.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 51.34
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 46.92
+      }
+    ],
+    "stock": 386,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1034",
+    "name": "Spannbacke Kompakt für Kantenschleifer KS-200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.65
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.56
+      }
+    ],
+    "stock": 261,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1035",
+    "name": "Zahnriemen Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 25.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 23.9
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 21.85
+      }
+    ],
+    "stock": 69,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1036",
+    "name": "Endschalter Pro für Kantenschleifer KS-200",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 31.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 29.2
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 26.69
+      }
+    ],
+    "stock": 4,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1037",
+    "name": "Kohlebürste Standard für Plattensäge PS-3200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 7.72
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.06
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1038",
+    "name": "Luftfilter HD für Bohrautomat BA-400",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.88
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.94
+      }
+    ],
+    "stock": 284,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1039",
+    "name": "Kugellager Kompakt für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.56
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.82
+      }
+    ],
+    "stock": 44,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1040",
+    "name": "Zahnriemen Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 37
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 34.41
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 31.45
+      }
+    ],
+    "stock": 135,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1041",
+    "name": "Sägeblatt Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 71.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 66.59
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 60.86
+      }
+    ],
+    "stock": 246,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1042",
+    "name": "Plattenhalter Acryl XL",
+    "description": "Halter für dicke Acrylplatten von 15 bis 40 mm Stärke, mit Gummieinlage gegen Kratzer. Passend für Biegegerät und Plattensäge.",
+    "machines": [
+      "AB-80",
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 5.1
+      },
+      {
+        "minQty": 50,
+        "unitPrice": 4.6
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 4.2
+      }
+    ],
+    "stock": 340,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1043",
+    "name": "Kugellager Plus für Kantenschleifer KS-200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 7.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 6.88
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 6.29
+      }
+    ],
+    "stock": 162,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1044",
+    "name": "Kugellager Pro für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.88
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.94
+      }
+    ],
+    "stock": 299,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1045",
+    "name": "Frässpindel-Spannzange Kompakt für Plattensäge PS-3200",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 26.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 24.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 22.36
+      }
+    ],
+    "stock": 234,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1046",
+    "name": "Anschlagschiene Kompakt für Plattensäge PS-3200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 58.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 54.78
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 50.07
+      }
+    ],
+    "stock": 372,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1047",
+    "name": "Dichtungssatz Standard für Bohrautomat BA-400",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 17.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.9
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 14.54
+      }
+    ],
+    "stock": 218,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1048",
+    "name": "Schleifband Plus für Kantenschleifer KS-200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.65
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.91
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1049",
+    "name": "Absaugschlauch Pro für CNC-Fräse CF-600",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 42.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 39.15
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 35.79
+      }
+    ],
+    "stock": 259,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1050",
+    "name": "Luftfilter HD für Kantenschleifer KS-200",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.53
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.54
+      }
+    ],
+    "stock": 349,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1051",
+    "name": "Zahnriemen HD für Acryl-Biegegerät AB-80",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 35.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 33.39
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 30.51
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1052",
+    "name": "Zahnriemen Kompakt für Kantenschleifer KS-200",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 31.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 29.39
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 26.86
+      }
+    ],
+    "stock": 297,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1053",
+    "name": "Endschalter Standard für Acryl-Biegegerät AB-80",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 27.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 25.2
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.04
+      }
+    ],
+    "stock": 219,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1054",
+    "name": "Spannbacke Pro für CNC-Fräse CF-600",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 26.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 24.92
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 22.78
+      }
+    ],
+    "stock": 218,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1055",
+    "name": "Anschlagschiene Pro für Acryl-Biegegerät AB-80",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 94
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 87.42
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 79.9
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1056",
+    "name": "Dichtungssatz Pro für Bohrautomat BA-400",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.6
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.69
+      }
+    ],
+    "stock": 71,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1057",
+    "name": "Endschalter Standard für Plattensäge PS-3200",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 24
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 22.32
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 20.4
+      }
+    ],
+    "stock": 314,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1058",
+    "name": "Kohlebürste Kompakt für Kantenschleifer KS-200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 6.51
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.95
+      }
+    ],
+    "stock": 78,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1059",
+    "name": "Luftfilter Plus für Bohrautomat BA-400",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.99
+      }
+    ],
+    "stock": 212,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1060",
+    "name": "Dichtungssatz Standard für Bohrautomat BA-400",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 10.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.95
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.09
+      }
+    ],
+    "stock": 304,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1061",
+    "name": "Kohlebürste HD für CNC-Fräse CF-600",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.44
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.46
+      }
+    ],
+    "stock": 391,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1062",
+    "name": "Dichtungssatz Standard für CNC-Fräse CF-600",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.79
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.52
+      }
+    ],
+    "stock": 253,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1063",
+    "name": "Kugellager Plus für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 7.91
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.23
+      }
+    ],
+    "stock": 249,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1064",
+    "name": "Heizstab Standard für Kantenschleifer KS-200",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 40.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 37.39
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 34.17
+      }
+    ],
+    "stock": 138,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1065",
+    "name": "Zahnriemen Pro für Bohrautomat BA-400",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 28.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 26.41
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 24.14
+      }
+    ],
+    "stock": 47,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1066",
+    "name": "Dichtungssatz Plus für Kantenschleifer KS-200",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.9
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.88
+      }
+    ],
+    "stock": 287,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1067",
+    "name": "Spannbacke Plus für Plattensäge PS-3200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.39
+      }
+    ],
+    "stock": 295,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1068",
+    "name": "Sägeblatt HD für Acryl-Biegegerät AB-80",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 73
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 67.89
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 62.05
+      }
+    ],
+    "stock": 74,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1069",
+    "name": "Sägeblatt Standard für CNC-Fräse CF-600",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 74.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 69.29
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 63.33
+      }
+    ],
+    "stock": 307,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1070",
+    "name": "Anschlagschiene HD für CNC-Fräse CF-600",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 77.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 72.35
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 66.13
+      }
+    ],
+    "stock": 376,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1071",
+    "name": "Luftfilter Kompakt für CNC-Fräse CF-600",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.42
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.52
+      }
+    ],
+    "stock": 153,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1072",
+    "name": "Schleifband HD für CNC-Fräse CF-600",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.79
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.86
+      }
+    ],
+    "stock": 53,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1073",
+    "name": "Anschlagschiene HD für Plattensäge PS-3200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 101.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 94.21
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 86.1
+      }
+    ],
+    "stock": 59,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1074",
+    "name": "Kugellager Pro für CNC-Fräse CF-600",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.53
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.54
+      }
+    ],
+    "stock": 247,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1075",
+    "name": "Kugellager Kompakt für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.83
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.73
+      }
+    ],
+    "stock": 111,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1076",
+    "name": "Spannbacke Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 27.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 25.39
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.21
+      }
+    ],
+    "stock": 111,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1077",
+    "name": "Plattenhalter Acryl S",
+    "description": "Halter für dünne Acrylplatten bis 8 mm Stärke. Nicht geeignet für dicke Platten.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 3.4
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 2.9
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 14
+  },
+  {
+    "articleNo": "A-1078",
+    "name": "Absaugschlauch Pro für CNC-Fräse CF-600",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 35.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 33.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 30.26
+      }
+    ],
+    "stock": 32,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1079",
+    "name": "Anschlagschiene Kompakt für Kantenschleifer KS-200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 61.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 57.38
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 52.45
+      }
+    ],
+    "stock": 114,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1080",
+    "name": "Spannbacke Pro für Kantenschleifer KS-200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 22.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 21.3
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 19.47
+      }
+    ],
+    "stock": 133,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1081",
+    "name": "Heizstab HD für Acryl-Biegegerät AB-80",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 53.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 50.13
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 45.82
+      }
+    ],
+    "stock": 312,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1082",
+    "name": "Absaugschlauch Standard für Plattensäge PS-3200",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 43
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 39.99
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 36.55
+      }
+    ],
+    "stock": 286,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1083",
+    "name": "Sägeblatt Standard für CNC-Fräse CF-600",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 118.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 110.58
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 101.07
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1084",
+    "name": "Anschlagschiene Standard für CNC-Fräse CF-600",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 62.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 57.75
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 52.79
+      }
+    ],
+    "stock": 331,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1085",
+    "name": "Kugellager HD für CNC-Fräse CF-600",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.99
+      }
+    ],
+    "stock": 49,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1086",
+    "name": "Endschalter Standard für Plattensäge PS-3200",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 29.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 27.62
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 25.24
+      }
+    ],
+    "stock": 353,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1087",
+    "name": "Schleifband Kompakt für Kantenschleifer KS-200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.21
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 12.07
+      }
+    ],
+    "stock": 192,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1088",
+    "name": "Dichtungssatz Pro für CNC-Fräse CF-600",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 16.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.72
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 14.36
+      }
+    ],
+    "stock": 255,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1089",
+    "name": "Anschlagschiene Kompakt für Kantenschleifer KS-200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 70.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 65.47
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 59.84
+      }
+    ],
+    "stock": 154,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1090",
+    "name": "Kohlebürste Standard für Acryl-Biegegerät AB-80",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.44
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.46
+      }
+    ],
+    "stock": 136,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1091",
+    "name": "Sägeblatt Plus für Acryl-Biegegerät AB-80",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 107.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 100.07
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 91.46
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1092",
+    "name": "Spannbacke Kompakt für CNC-Fräse CF-600",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 27.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 25.76
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.55
+      }
+    ],
+    "stock": 48,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1093",
+    "name": "Endschalter Plus für Acryl-Biegegerät AB-80",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 34
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 31.62
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 28.9
+      }
+    ],
+    "stock": 231,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1094",
+    "name": "Kugellager Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.33
+      }
+    ],
+    "stock": 307,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1095",
+    "name": "Kohlebürste HD für Plattensäge PS-3200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.63
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.63
+      }
+    ],
+    "stock": 324,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1096",
+    "name": "Luftfilter HD für Acryl-Biegegerät AB-80",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 10
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.3
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.5
+      }
+    ],
+    "stock": 331,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1097",
+    "name": "Kugellager Kompakt für CNC-Fräse CF-600",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 6.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 6.05
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.53
+      }
+    ],
+    "stock": 340,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1098",
+    "name": "Kohlebürste Kompakt für Kantenschleifer KS-200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.74
+      }
+    ],
+    "stock": 76,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1099",
+    "name": "Kohlebürste Plus für Kantenschleifer KS-200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.74
+      }
+    ],
+    "stock": 38,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1100",
+    "name": "Sägeblatt HD für Acryl-Biegegerät AB-80",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 86.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 80.17
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 73.27
+      }
+    ],
+    "stock": 264,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1101",
+    "name": "Luftfilter Plus für CNC-Fräse CF-600",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.23
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.01
+      }
+    ],
+    "stock": 220,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1102",
+    "name": "Heizstab Plus für Bohrautomat BA-400",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 58.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 54.78
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 50.07
+      }
+    ],
+    "stock": 42,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1103",
+    "name": "Schleifband Pro für Plattensäge PS-3200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.84
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.07
+      }
+    ],
+    "stock": 294,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1104",
+    "name": "Sägeblatt HD für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 94.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 88.16
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 80.58
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1105",
+    "name": "Heizstab HD für Plattensäge PS-3200",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 54.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 51.06
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 46.67
+      }
+    ],
+    "stock": 82,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1106",
+    "name": "Sägeblatt Kompakt für Kantenschleifer KS-200",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 102.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 95.23
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 87.04
+      }
+    ],
+    "stock": 24,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1107",
+    "name": "Dichtungssatz Standard für Kantenschleifer KS-200",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.99
+      }
+    ],
+    "stock": 17,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1108",
+    "name": "Näherungssensor HD für CNC-Fräse CF-600",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 49.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 45.66
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 41.74
+      }
+    ],
+    "stock": 228,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1109",
+    "name": "Sägeblatt Standard für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 107.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 99.88
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 91.29
+      }
+    ],
+    "stock": 62,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1110",
+    "name": "Zahnriemen Pro für Plattensäge PS-3200",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 43.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 40.27
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 36.81
+      }
+    ],
+    "stock": 18,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1111",
+    "name": "Luftfilter Kompakt für Kantenschleifer KS-200",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.35
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.37
+      }
+    ],
+    "stock": 376,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1112",
+    "name": "Schleifband HD für Acryl-Biegegerät AB-80",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 10.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.39
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.58
+      }
+    ],
+    "stock": 370,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1113",
+    "name": "Spannbacke Plus für Plattensäge PS-3200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 25.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 23.81
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 21.76
+      }
+    ],
+    "stock": 296,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1114",
+    "name": "Frässpindel-Spannzange Standard für Kantenschleifer KS-200",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 35.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 32.83
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 30
+      }
+    ],
+    "stock": 91,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1115",
+    "name": "Endschalter Standard für Plattensäge PS-3200",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 24.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 23.06
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 21.08
+      }
+    ],
+    "stock": 256,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1116",
+    "name": "Endschalter Kompakt für CNC-Fräse CF-600",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 35.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 32.64
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 29.84
+      }
+    ],
+    "stock": 132,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1117",
+    "name": "Spannbacke Standard für CNC-Fräse CF-600",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 18.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 17.21
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 15.73
+      }
+    ],
+    "stock": 338,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1118",
+    "name": "Kugellager Pro für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.56
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.48
+      }
+    ],
+    "stock": 39,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1119",
+    "name": "Heizstab Standard für Acryl-Biegegerät AB-80",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 51.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 48.27
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 44.11
+      }
+    ],
+    "stock": 223,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1120",
+    "name": "Kugellager Pro für Kantenschleifer KS-200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.07
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.12
+      }
+    ],
+    "stock": 292,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1121",
+    "name": "Spannbacke Pro für CNC-Fräse CF-600",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 22.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 20.93
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 19.13
+      }
+    ],
+    "stock": 118,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1122",
+    "name": "Heizstab Kompakt für Bohrautomat BA-400",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 50.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 46.87
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 42.84
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1123",
+    "name": "Anschlagschiene Plus für Bohrautomat BA-400",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 90.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 84.44
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 77.18
+      }
+    ],
+    "stock": 272,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1124",
+    "name": "Zahnriemen Standard für CNC-Fräse CF-600",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 32.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 29.95
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 27.37
+      }
+    ],
+    "stock": 315,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1125",
+    "name": "Kugellager HD für Kantenschleifer KS-200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.28
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.57
+      }
+    ],
+    "stock": 211,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1126",
+    "name": "Schleifband Standard für Plattensäge PS-3200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.84
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.07
+      }
+    ],
+    "stock": 144,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1127",
+    "name": "Näherungssensor Plus für Bohrautomat BA-400",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 40.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 37.48
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 34.25
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1128",
+    "name": "Luftfilter Plus für Acryl-Biegegerät AB-80",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.58
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 12.41
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1129",
+    "name": "Schleifband HD für Kantenschleifer KS-200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.32
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.09
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1130",
+    "name": "Dichtungssatz Kompakt für Plattensäge PS-3200",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.76
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 12.58
+      }
+    ],
+    "stock": 73,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1131",
+    "name": "Kohlebürste Plus für Acryl-Biegegerät AB-80",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.07
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.12
+      }
+    ],
+    "stock": 230,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1132",
+    "name": "Spannbacke Kompakt für CNC-Fräse CF-600",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 24.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 22.41
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 20.49
+      }
+    ],
+    "stock": 81,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1133",
+    "name": "Absaugschlauch Standard für CNC-Fräse CF-600",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 34.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 32.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 29.67
+      }
+    ],
+    "stock": 193,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1134",
+    "name": "Heizstab Kompakt für Kantenschleifer KS-200",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 71.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 66.87
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 61.12
+      }
+    ],
+    "stock": 253,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1135",
+    "name": "Kugellager Plus für Acryl-Biegegerät AB-80",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.32
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.43
+      }
+    ],
+    "stock": 381,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1136",
+    "name": "Anschlagschiene Standard für Kantenschleifer KS-200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 57.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 53.85
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 49.22
+      }
+    ],
+    "stock": 152,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1137",
+    "name": "Sägeblatt Standard für Acryl-Biegegerät AB-80",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 104.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 97.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 89.08
+      }
+    ],
+    "stock": 196,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1138",
+    "name": "Spannbacke Kompakt für Bohrautomat BA-400",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 28.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 26.13
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.89
+      }
+    ],
+    "stock": 84,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1139",
+    "name": "Kugellager Pro für Kantenschleifer KS-200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 7.44
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 6.8
+      }
+    ],
+    "stock": 347,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1140",
+    "name": "Spannbacke Plus für Plattensäge PS-3200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 25.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 23.81
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 21.76
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1141",
+    "name": "Kohlebürste Kompakt für Plattensäge PS-3200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.42
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.52
+      }
+    ],
+    "stock": 257,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1142",
+    "name": "Frässpindel-Spannzange HD für Acryl-Biegegerät AB-80",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 28
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 26.04
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.8
+      }
+    ],
+    "stock": 334,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1143",
+    "name": "Anschlagschiene Plus für Plattensäge PS-3200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 67.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 62.5
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 57.12
+      }
+    ],
+    "stock": 100,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1144",
+    "name": "Näherungssensor Kompakt für Bohrautomat BA-400",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 39.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 36.74
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 33.57
+      }
+    ],
+    "stock": 220,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1145",
+    "name": "Sägeblatt Pro für CNC-Fräse CF-600",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 78.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 73.28
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 66.98
+      }
+    ],
+    "stock": 254,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1146",
+    "name": "Frässpindel-Spannzange Kompakt für CNC-Fräse CF-600",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 33
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 30.69
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 28.05
+      }
+    ],
+    "stock": 257,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1147",
+    "name": "Heizstab HD für Bohrautomat BA-400",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 68
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 63.24
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 57.8
+      }
+    ],
+    "stock": 313,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1148",
+    "name": "Heizstab Kompakt für CNC-Fräse CF-600",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 64.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 60.17
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 55
+      }
+    ],
+    "stock": 57,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1149",
+    "name": "Luftfilter HD für Bohrautomat BA-400",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.93
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.82
+      }
+    ],
+    "stock": 382,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1150",
+    "name": "Schleifband Pro für Kantenschleifer KS-200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.53
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.54
+      }
+    ],
+    "stock": 103,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1151",
+    "name": "Zahnriemen HD für Kantenschleifer KS-200",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 48.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 44.92
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 41.06
+      }
+    ],
+    "stock": 256,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1152",
+    "name": "Kohlebürste Kompakt für Bohrautomat BA-400",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 5.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 5.49
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.02
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1153",
+    "name": "Kohlebürste Standard für Plattensäge PS-3200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 5.58
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.1
+      }
+    ],
+    "stock": 233,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1154",
+    "name": "Luftfilter Pro für Bohrautomat BA-400",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 17
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.81
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 14.45
+      }
+    ],
+    "stock": 303,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1155",
+    "name": "Näherungssensor Plus für Bohrautomat BA-400",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 63.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 59.15
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 54.06
+      }
+    ],
+    "stock": 297,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1156",
+    "name": "Dichtungssatz HD für Bohrautomat BA-400",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 21.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 20.09
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 18.36
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1157",
+    "name": "Sägeblatt Kompakt für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 80.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 74.49
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 68.08
+      }
+    ],
+    "stock": 281,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1158",
+    "name": "Heizstab Standard für Bohrautomat BA-400",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 76
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 70.68
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 64.6
+      }
+    ],
+    "stock": 241,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1159",
+    "name": "Endschalter HD für CNC-Fräse CF-600",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 25.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 23.44
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 21.42
+      }
+    ],
+    "stock": 387,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1160",
+    "name": "Näherungssensor Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 54.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 50.87
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 46.5
+      }
+    ],
+    "stock": 68,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1161",
+    "name": "Endschalter Pro für Acryl-Biegegerät AB-80",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 19
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 17.67
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 16.15
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1162",
+    "name": "Näherungssensor HD für Plattensäge PS-3200",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 56.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 52.82
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 48.28
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1163",
+    "name": "Kugellager Standard für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 6.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 6.05
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.53
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1164",
+    "name": "Näherungssensor Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 32
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 29.76
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 27.2
+      }
+    ],
+    "stock": 153,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1165",
+    "name": "Kohlebürste Standard für Acryl-Biegegerät AB-80",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 6.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 5.77
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.27
+      }
+    ],
+    "stock": 238,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1166",
+    "name": "Frässpindel-Spannzange Kompakt für CNC-Fräse CF-600",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 23.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 21.67
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 19.81
+      }
+    ],
+    "stock": 139,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1167",
+    "name": "Kugellager Plus für Kantenschleifer KS-200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.33
+      }
+    ],
+    "stock": 54,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1168",
+    "name": "Sägeblatt Pro für Kantenschleifer KS-200",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 80.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 74.77
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 68.34
+      }
+    ],
+    "stock": 236,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1169",
+    "name": "Dichtungssatz Pro für Acryl-Biegegerät AB-80",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 19.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 18.14
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 16.58
+      }
+    ],
+    "stock": 175,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1170",
+    "name": "Endschalter HD für Bohrautomat BA-400",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 28
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 26.04
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.8
+      }
+    ],
+    "stock": 127,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1171",
+    "name": "Zahnriemen Plus für Acryl-Biegegerät AB-80",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 30.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 28.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 26.01
+      }
+    ],
+    "stock": 28,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1172",
+    "name": "Luftfilter Kompakt für Bohrautomat BA-400",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.18
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.14
+      }
+    ],
+    "stock": 46,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1173",
+    "name": "Frässpindel-Spannzange Plus für CNC-Fräse CF-600",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 30
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 27.9
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 25.5
+      }
+    ],
+    "stock": 94,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1174",
+    "name": "Endschalter Plus für Kantenschleifer KS-200",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 27.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 25.3
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.12
+      }
+    ],
+    "stock": 201,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1175",
+    "name": "Absaugschlauch Kompakt für Plattensäge PS-3200",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 39.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 36.74
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 33.57
+      }
+    ],
+    "stock": 362,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1176",
+    "name": "Spannbacke HD für Acryl-Biegegerät AB-80",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 20.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 19.25
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 17.6
+      }
+    ],
+    "stock": 396,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1177",
+    "name": "Spannbacke HD für Acryl-Biegegerät AB-80",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.23
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.01
+      }
+    ],
+    "stock": 276,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1178",
+    "name": "Sägeblatt Plus für Plattensäge PS-3200",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 100.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 93.84
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 85.77
+      }
+    ],
+    "stock": 149,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1179",
+    "name": "Spannbacke Pro für Kantenschleifer KS-200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 16.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.97
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.69
+      }
+    ],
+    "stock": 73,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1180",
+    "name": "Näherungssensor Standard für Acryl-Biegegerät AB-80",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 39.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 36.64
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 33.49
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1181",
+    "name": "Frässpindel-Spannzange Kompakt für Plattensäge PS-3200",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 35.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 32.74
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 29.92
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1182",
+    "name": "Frässpindel-Spannzange Pro für Plattensäge PS-3200",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 23.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 21.48
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 19.64
+      }
+    ],
+    "stock": 62,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1183",
+    "name": "Zahnriemen HD für Plattensäge PS-3200",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 47.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 44.36
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 40.55
+      }
+    ],
+    "stock": 252,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1184",
+    "name": "Luftfilter Plus für CNC-Fräse CF-600",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.11
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.99
+      }
+    ],
+    "stock": 367,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1185",
+    "name": "Zahnriemen Standard für Acryl-Biegegerät AB-80",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 42.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 39.53
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 36.13
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1186",
+    "name": "Absaugschlauch Kompakt für Plattensäge PS-3200",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 19.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 17.76
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 16.24
+      }
+    ],
+    "stock": 262,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1187",
+    "name": "Luftfilter HD für Plattensäge PS-3200",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 16.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.72
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 14.36
+      }
+    ],
+    "stock": 35,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1188",
+    "name": "Frässpindel-Spannzange Pro für Bohrautomat BA-400",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 37.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 35.06
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 32.05
+      }
+    ],
+    "stock": 270,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1189",
+    "name": "Luftfilter Pro für CNC-Fräse CF-600",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.56
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.82
+      }
+    ],
+    "stock": 49,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1190",
+    "name": "Schleifband HD für Bohrautomat BA-400",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 16.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.16
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.86
+      }
+    ],
+    "stock": 84,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1191",
+    "name": "Anschlagschiene Plus für Kantenschleifer KS-200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 99.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 92.26
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 84.32
+      }
+    ],
+    "stock": 59,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1192",
+    "name": "Endschalter Standard für CNC-Fräse CF-600",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 29.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 27.16
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 24.82
+      }
+    ],
+    "stock": 129,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1193",
+    "name": "Kohlebürste Plus für Plattensäge PS-3200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 7.44
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 6.8
+      }
+    ],
+    "stock": 330,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1194",
+    "name": "Heizstab HD für CNC-Fräse CF-600",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 77.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 72.35
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 66.13
+      }
+    ],
+    "stock": 380,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1195",
+    "name": "Heizstab Plus für Kantenschleifer KS-200",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 55
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 51.15
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 46.75
+      }
+    ],
+    "stock": 199,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1196",
+    "name": "Näherungssensor Standard für Plattensäge PS-3200",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 59.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 55.52
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 50.75
+      }
+    ],
+    "stock": 166,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1197",
+    "name": "Spannbacke Plus für Kantenschleifer KS-200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.6
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.35
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1198",
+    "name": "Luftfilter Standard für CNC-Fräse CF-600",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 10.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.14
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.27
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1199",
+    "name": "Kohlebürste HD für Plattensäge PS-3200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 7.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 6.98
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 6.38
+      }
+    ],
+    "stock": 317,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1200",
+    "name": "Kohlebürste HD für Kantenschleifer KS-200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.31
+      }
+    ],
+    "stock": 35,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1201",
+    "name": "Näherungssensor Pro für CNC-Fräse CF-600",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 54
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 50.22
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 45.9
+      }
+    ],
+    "stock": 148,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1202",
+    "name": "Kugellager Plus für CNC-Fräse CF-600",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.56
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.82
+      }
+    ],
+    "stock": 377,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1203",
+    "name": "Kohlebürste HD für Acryl-Biegegerät AB-80",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 7.91
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.23
+      }
+    ],
+    "stock": 59,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1204",
+    "name": "Frässpindel-Spannzange Pro für Plattensäge PS-3200",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 18.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 16.93
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 15.47
+      }
+    ],
+    "stock": 36,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1205",
+    "name": "Schleifband Standard für Acryl-Biegegerät AB-80",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 16.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 15.72
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 14.36
+      }
+    ],
+    "stock": 372,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1206",
+    "name": "Dichtungssatz HD für Bohrautomat BA-400",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.79
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.86
+      }
+    ],
+    "stock": 302,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1207",
+    "name": "Absaugschlauch Plus für Bohrautomat BA-400",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 42.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 39.53
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 36.13
+      }
+    ],
+    "stock": 13,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1208",
+    "name": "Schleifband Pro für CNC-Fräse CF-600",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.02
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.9
+      }
+    ],
+    "stock": 167,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1209",
+    "name": "Luftfilter Plus für Kantenschleifer KS-200",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 15.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 14.23
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 13.01
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1210",
+    "name": "Endschalter Standard für Bohrautomat BA-400",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 33.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 30.78
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 28.14
+      }
+    ],
+    "stock": 3,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1211",
+    "name": "Sägeblatt Standard für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 85.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 79.89
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 73.02
+      }
+    ],
+    "stock": 85,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1212",
+    "name": "Spannbacke Standard für Kantenschleifer KS-200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 22.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 20.74
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 18.96
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1213",
+    "name": "Kohlebürste Kompakt für Plattensäge PS-3200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.31
+      }
+    ],
+    "stock": 203,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1214",
+    "name": "Näherungssensor Standard für CNC-Fräse CF-600",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 33.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 31.43
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 28.73
+      }
+    ],
+    "stock": 189,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1215",
+    "name": "Kohlebürste Kompakt für Kantenschleifer KS-200",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 7.81
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.14
+      }
+    ],
+    "stock": 316,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1216",
+    "name": "Anschlagschiene HD für CNC-Fräse CF-600",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 52.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 48.64
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 44.46
+      }
+    ],
+    "stock": 146,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1217",
+    "name": "Frässpindel-Spannzange HD für Acryl-Biegegerät AB-80",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 19
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 17.67
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 16.15
+      }
+    ],
+    "stock": 355,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1218",
+    "name": "Absaugschlauch Kompakt für Kantenschleifer KS-200",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 40.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 38.04
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 34.77
+      }
+    ],
+    "stock": 273,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1219",
+    "name": "Kohlebürste Kompakt für Bohrautomat BA-400",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 5.58
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.1
+      }
+    ],
+    "stock": 380,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1220",
+    "name": "Näherungssensor Standard für Acryl-Biegegerät AB-80",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 45.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 42.59
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 38.93
+      }
+    ],
+    "stock": 54,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1221",
+    "name": "Zahnriemen Pro für Kantenschleifer KS-200",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 44.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 41.01
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 37.49
+      }
+    ],
+    "stock": 37,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1222",
+    "name": "Luftfilter Plus für Acryl-Biegegerät AB-80",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 12.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 11.72
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 10.71
+      }
+    ],
+    "stock": 254,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1223",
+    "name": "Kohlebürste Pro für CNC-Fräse CF-600",
+    "description": "Kohlebürsten-Paar für den Universalmotor. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 7.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 6.6
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 6.03
+      }
+    ],
+    "stock": 273,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1224",
+    "name": "Absaugschlauch Pro für Acryl-Biegegerät AB-80",
+    "description": "Flexibler Absaugschlauch, antistatisch, für Späne und Staub. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 33.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 30.97
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 28.3
+      }
+    ],
+    "stock": 335,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1225",
+    "name": "Kugellager HD für Plattensäge PS-3200",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.83
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.73
+      }
+    ],
+    "stock": 244,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1226",
+    "name": "Dichtungssatz Plus für Acryl-Biegegerät AB-80",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 20.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 19.34
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 17.68
+      }
+    ],
+    "stock": 11,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1227",
+    "name": "Frässpindel-Spannzange HD für Kantenschleifer KS-200",
+    "description": "Präzisions-Spannzange ER25 für die Frässpindel. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 22.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 20.55
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 18.79
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1228",
+    "name": "Anschlagschiene Plus für Plattensäge PS-3200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 74.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 69.38
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 63.41
+      }
+    ],
+    "stock": 381,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1229",
+    "name": "Anschlagschiene HD für Kantenschleifer KS-200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 89.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 83.05
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 75.91
+      }
+    ],
+    "stock": 321,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1230",
+    "name": "Näherungssensor Plus für Kantenschleifer KS-200",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 31.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 29.3
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 26.78
+      }
+    ],
+    "stock": 5,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1231",
+    "name": "Spannbacke Standard für Bohrautomat BA-400",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 20.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 18.88
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 17.26
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1232",
+    "name": "Heizstab Standard für Plattensäge PS-3200",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 84.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 78.59
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 71.83
+      }
+    ],
+    "stock": 5,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1233",
+    "name": "Sägeblatt Kompakt für Bohrautomat BA-400",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 56.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 52.45
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 47.94
+      }
+    ],
+    "stock": 308,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1234",
+    "name": "Kugellager Standard für Bohrautomat BA-400",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 6.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 6.42
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 5.87
+      }
+    ],
+    "stock": 270,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1235",
+    "name": "Näherungssensor Pro für Acryl-Biegegerät AB-80",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 38.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 36.08
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 32.98
+      }
+    ],
+    "stock": 101,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1236",
+    "name": "Kugellager HD für Bohrautomat BA-400",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 13.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 12.37
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 11.31
+      }
+    ],
+    "stock": 95,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1237",
+    "name": "Anschlagschiene Standard für Kantenschleifer KS-200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 60.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 56.45
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 51.6
+      }
+    ],
+    "stock": 366,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1238",
+    "name": "Kugellager Plus für CNC-Fräse CF-600",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.84
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.07
+      }
+    ],
+    "stock": 139,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1239",
+    "name": "Luftfilter Standard für Bohrautomat BA-400",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.58
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 12.41
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1240",
+    "name": "Heizstab Pro für Plattensäge PS-3200",
+    "description": "Heizstab zum Erwärmen von Acrylglas entlang der Biegekante. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 86.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 80.82
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 73.87
+      }
+    ],
+    "stock": 239,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1241",
+    "name": "Luftfilter Plus für Acryl-Biegegerät AB-80",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.74
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.99
+      }
+    ],
+    "stock": 5,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1242",
+    "name": "Dichtungssatz Standard für Kantenschleifer KS-200",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 23.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 22.04
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 20.15
+      }
+    ],
+    "stock": 283,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1243",
+    "name": "Endschalter Kompakt für Plattensäge PS-3200",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 24.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 22.41
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 20.49
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1244",
+    "name": "Spannbacke Plus für Kantenschleifer KS-200",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 25.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 23.34
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 21.34
+      }
+    ],
+    "stock": 308,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1245",
+    "name": "Anschlagschiene Pro für Bohrautomat BA-400",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 65
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 60.45
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 55.25
+      }
+    ],
+    "stock": 2,
+    "leadTimeDays": 3
+  },
+  {
+    "articleNo": "A-1246",
+    "name": "Endschalter HD für CNC-Fräse CF-600",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 27.1
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 25.2
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 23.04
+      }
+    ],
+    "stock": 140,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1247",
+    "name": "Sägeblatt Standard für Plattensäge PS-3200",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 92.2
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 85.75
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 78.37
+      }
+    ],
+    "stock": 160,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1248",
+    "name": "Dichtungssatz Plus für CNC-Fräse CF-600",
+    "description": "Dichtungssatz für Pneumatikzylinder, ölbeständig. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 22
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 20.46
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 18.7
+      }
+    ],
+    "stock": 99,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1249",
+    "name": "Kugellager HD für CNC-Fräse CF-600",
+    "description": "Rillenkugellager, beidseitig abgedichtet, wartungsfrei. Original-Ersatzteil für CNC-Fräse CF-600.",
+    "machines": [
+      "CF-600"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 8.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 8.09
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 7.4
+      }
+    ],
+    "stock": 157,
+    "leadTimeDays": 5
+  },
+  {
+    "articleNo": "A-1250",
+    "name": "Anschlagschiene Standard für Plattensäge PS-3200",
+    "description": "Aluminium-Anschlagschiene mit Skala für exakte Zuschnitte. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 84.8
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 78.86
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 72.08
+      }
+    ],
+    "stock": 367,
+    "leadTimeDays": 10
+  },
+  {
+    "articleNo": "A-1251",
+    "name": "Luftfilter HD für Kantenschleifer KS-200",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 11.3
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 10.51
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 9.61
+      }
+    ],
+    "stock": 193,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1252",
+    "name": "Schleifband Pro für Acryl-Biegegerät AB-80",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 9.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.02
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.24
+      }
+    ],
+    "stock": 195,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1253",
+    "name": "Endschalter Pro für Bohrautomat BA-400",
+    "description": "Mechanischer Endschalter zur Positionsbegrenzung der Achse. Original-Ersatzteil für Bohrautomat BA-400.",
+    "machines": [
+      "BA-400"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 34.5
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 32.09
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 29.33
+      }
+    ],
+    "stock": 72,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1254",
+    "name": "Zahnriemen Pro für Kantenschleifer KS-200",
+    "description": "Zahnriemen für den Vorschubantrieb, verstärkt mit Glasfaser. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 49.9
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 46.41
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 42.42
+      }
+    ],
+    "stock": 205,
+    "leadTimeDays": 2
+  },
+  {
+    "articleNo": "A-1255",
+    "name": "Sägeblatt Pro für Plattensäge PS-3200",
+    "description": "Hartmetall-Sägeblatt für Kunststoff- und Verbundplatten, splitterarmer Schnitt. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 76.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 71.05
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 64.94
+      }
+    ],
+    "stock": 0,
+    "leadTimeDays": 1
+  },
+  {
+    "articleNo": "A-1256",
+    "name": "Schleifband HD für Kantenschleifer KS-200",
+    "description": "Schleifband für Kanten aus Acryl, Holz und Verbundwerkstoff. Original-Ersatzteil für Kantenschleifer KS-200.",
+    "machines": [
+      "KS-200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 14.6
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 13.58
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 12.41
+      }
+    ],
+    "stock": 319,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1257",
+    "name": "Spannbacke Plus für Acryl-Biegegerät AB-80",
+    "description": "Spannbacke aus gehärtetem Stahl zum sicheren Fixieren von Werkstücken. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 23
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 21.39
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 19.55
+      }
+    ],
+    "stock": 284,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1258",
+    "name": "Näherungssensor Plus für Plattensäge PS-3200",
+    "description": "Induktiver Näherungssensor M12 zur Referenzfahrt. Original-Ersatzteil für Plattensäge PS-3200.",
+    "machines": [
+      "PS-3200"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 30.7
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 28.55
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 26.1
+      }
+    ],
+    "stock": 87,
+    "leadTimeDays": 21
+  },
+  {
+    "articleNo": "A-1259",
+    "name": "Luftfilter Kompakt für Acryl-Biegegerät AB-80",
+    "description": "Ersatz-Luftfilter für die Wartungseinheit, 5 µm. Original-Ersatzteil für Acryl-Biegegerät AB-80.",
+    "machines": [
+      "AB-80"
+    ],
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "unitPrice": 10.4
+      },
+      {
+        "minQty": 25,
+        "unitPrice": 9.67
+      },
+      {
+        "minQty": 100,
+        "unitPrice": 8.84
+      }
+    ],
+    "stock": 300,
+    "leadTimeDays": 3
+  }
+]
