@@ -1,7 +1,7 @@
 # Architektur
 
 ```
-Kunde ──Text (später Stimme)──▶ Agent (OpenAI gpt-6-luna, eigene Schleife)
+Kunde ──Text (später Stimme)──▶ Agent (DeepSeek/OpenAI, eigene Schleife)
                                    │  Tool Calling (strict JSON-Schemas)
              ┌─────────────────────┼──────────────────────┬────────────────────┐
              ▼                     ▼                      ▼                    ▼
@@ -24,8 +24,9 @@ Kunde ──Text (später Stimme)──▶ Agent (OpenAI gpt-6-luna, eigene Schl
 | **Eigene Agenten-Schleife statt Framework** | Volle Kontrolle, leicht testbar (Fake-Modell in `test/`), keine Abhängigkeit | Mehr eigener Code |
 | **Idempotenter Rückruf** | „Sind Sie noch dran?“ darf kein zweites Ticket erzeugen. In der DB: `unique(conversation_id)` | – |
 | **Prüfungen per Code statt LLM-Judge** | Pflichtregeln (Preis belegt? kein zweites Ticket?) sind eindeutig prüfbar. LLM-Judges übersehen gerade solche Fehler. | Für weiche Kriterien (Ton) später ein Judge aus anderer Modellfamilie, an Menschen kalibriert |
-| **`store: false`** | Kundenanfragen werden beim Anbieter nicht gespeichert. Das Reasoning wird verschlüsselt selbst mitgeführt | etwas größere Requests |
-| **Kleines Modell (`gpt-6-luna`)** | Die Werkzeuge erledigen die schwere Arbeit, das Modell muss nur verstehen und formulieren. Günstig und schnell | Per Eval gegen ein größeres Modell vergleichen |
+| **Anbieterunabhängige Chat-Completions-API** | DeepSeek, OpenAI oder jeder kompatible Endpunkt, per `.env` wählbar. Die Werkzeuge bleiben gleich | Anbieterspezifische Extras (z. B. Responses API) bewusst nicht genutzt |
+| **Datenschutz** | Demo mit fiktiven Daten über DeepSeek. Für echte Kundendaten EU-Hosting oder ein lokales Modell (z. B. über Ollama/vLLM) | Wechsel per Konfiguration |
+| **Kleines Modell (`deepseek-chat` / `gpt-6-luna`)** | Die Werkzeuge erledigen die schwere Arbeit, das Modell muss nur verstehen und formulieren. Günstig und schnell | Per Eval gegen ein größeres Modell vergleichen |
 | **Embeddings vorab berechnet** (`data/embeddings.json`) | Nur die Suchanfrage wird live eingebettet. Läuft auch serverless (Vercel) | Nach jeder Datenänderung `npm run embed` |
 
 ## Nächste Ausbaustufen

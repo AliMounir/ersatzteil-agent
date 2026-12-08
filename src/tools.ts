@@ -1,21 +1,23 @@
 // Die Werkzeuge des Agenten. Regel: Alles, was sich berechnen lässt (Preise, Staffeln, Lieferzeiten),
 // entscheidet dieser Code – das Sprachmodell formuliert nur. Kein Werkzeug ruft ein LLM auf.
-import type OpenAI from "openai";
 import type { Catalog, Part } from "./data.ts";
 import type { HybridSearch } from "./search/hybrid.ts";
 import { formatEuro, normalizeArticleNo, numberToGerman } from "./text.ts";
 
-export type ToolDef = OpenAI.Responses.FunctionTool;
+/** Anbieterneutrale Werkzeugdefinition (Name, Beschreibung, JSON-Schema). */
+export interface ToolDef {
+  name: string;
+  description: string;
+  parameters: Record<string, unknown>;
+}
 
 export const TOOL_DEFS: ToolDef[] = [
   {
-    type: "function",
     name: "search_parts",
     description:
       "Durchsucht den Ersatzteilkatalog und die FAQ (Versand, Zahlung, Rückgabe, Servicezeiten, Montage). " +
       "Nutze es für jede Frage nach einem Teil (Beschreibung, Maschine oder Artikelnummer) und für allgemeine Servicefragen. " +
       "Liefert keine Preise – dafür get_price verwenden.",
-    strict: true,
     parameters: {
       type: "object",
       properties: { query: { type: "string", description: "Suchanfrage in natürlicher Sprache oder Artikelnummer, z. B. 'A-1042'." } },
@@ -24,12 +26,10 @@ export const TOOL_DEFS: ToolDef[] = [
     },
   },
   {
-    type: "function",
     name: "get_price",
     description:
       "Liefert den verbindlichen Stückpreis aus der Staffelpreistabelle für eine Artikelnummer und Menge, inklusive Gesamtpreis " +
       "und einer vorlesbaren Fassung. Einzige erlaubte Quelle für Preise.",
-    strict: true,
     parameters: {
       type: "object",
       properties: {
@@ -41,10 +41,8 @@ export const TOOL_DEFS: ToolDef[] = [
     },
   },
   {
-    type: "function",
     name: "get_delivery",
     description: "Liefert Lagerbestand und Lieferzeit für eine Artikelnummer und Menge.",
-    strict: true,
     parameters: {
       type: "object",
       properties: {
@@ -56,12 +54,10 @@ export const TOOL_DEFS: ToolDef[] = [
     },
   },
   {
-    type: "function",
     name: "create_callback",
     description:
       "Legt einen Rückrufwunsch für das Serviceteam an (z. B. bei Sonderteilen, Montage, Reklamation oder wenn du eine Frage " +
       "nicht beantworten kannst). Pro Gespräch wird höchstens ein Rückruf angelegt.",
-    strict: true,
     parameters: {
       type: "object",
       properties: {

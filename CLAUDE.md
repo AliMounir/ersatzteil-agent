@@ -2,14 +2,15 @@
 
 ## Projekt
 Deutschsprachiger Agent für Ersatzteil-, Preis- und Lieferanfragen eines **fiktiven** Maschinenbau-Mittelständlers.
-TypeScript (ESM, Node 22), OpenAI Responses API über das offizielle `openai`-SDK (eigene Agenten-Schleife, kein Framework).
+TypeScript (ESM, Node 22), OpenAI-kompatible Chat-Completions-API über das `openai`-SDK (eigene Agenten-Schleife, kein Framework).
+Anbieter per `LLM_PROVIDER` in `.env`: `deepseek` (Standard, `deepseek-chat`) oder `openai` (`gpt-6-luna`).
 
 ## Befehle
 - `npm run data` – fiktive Daten nach `data/` erzeugen (deterministisch)
 - `npm test` – Offline-Tests (kein API-Key nötig), **nach jeder Änderung ausführen**
 - `npm run typecheck` – muss fehlerfrei sein
 - `npm run embed` – Embeddings für Katalog + FAQ neu berechnen (nach jeder Datenänderung)
-- `npm run chat` – interaktiver Chat (braucht `OPENAI_API_KEY` in `.env`)
+- `npm run chat` – interaktiver Chat (braucht `DEEPSEEK_API_KEY` bzw. `OPENAI_API_KEY` in `.env`)
 - `npm run eval -- --runs 3` – Eval-Suite gegen die echte API (**kostet Geld**, vorher fragen)
 
 ## Harte Regeln

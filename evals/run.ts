@@ -1,10 +1,10 @@
 // Eval-Lauf: jeder Fall N-mal (Sprachmodelle antworten nicht jedes Mal gleich) → Bestehensquote je Fall und gesamt.
 // Aufruf: npm run eval -- --runs 3 [--case preis-staffel-120] [--concurrency 4]
-// Achtung: Jeder Lauf ruft die OpenAI-API auf und kostet Geld (bei gpt-6-luna nur Cent-Beträge).
+// Achtung: Jeder Lauf ruft die LLM-API auf (DeepSeek oder OpenAI) und kostet Geld – bei kleinen Modellen Cent-Beträge.
 import "../src/env.ts";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
-import { Agent, MODEL, openaiCreateResponse } from "../src/agent.ts";
+import { Agent, MODEL, PROVIDER, createLlmClient } from "../src/agent.ts";
 import { buildRuntime } from "../src/runtime.ts";
 import { evaluate, type CheckOutcome, type EvalCase } from "./checks.ts";
 
@@ -20,7 +20,7 @@ const cases = (JSON.parse(readFileSync("evals/cases.json", "utf8")) as EvalCase[
   (c) => !args.case || c.id === args.case,
 );
 const { executeTool, search } = buildRuntime();
-const createResponse = openaiCreateResponse();
+const createCompletion = createLlmClient();
 
 // $ pro 1 Mio. Tokens (Input, Output) – nur für die Kostenschätzung.
 // Quelle für gpt-6-luna: Everlasts Kostenrechnung (Okt. 2026) – vor Gebrauch mit openai.com/pricing abgleichen.
@@ -41,7 +41,7 @@ interface RunResult {
 }
 
 async function runOnce(c: EvalCase, run: number): Promise<RunResult> {
-  const agent = new Agent(createResponse, executeTool, `${c.id}-${run}-${Date.now()}`);
+  const agent = new Agent(createCompletion, executeTool, `${c.id}-${run}-${Date.now()}`);
   const traces = [];
   try {
     for (const turn of c.turns) traces.push(await agent.send(turn));
@@ -75,7 +75,7 @@ async function worker() {
     process.stdout.write(r.passed ? "." : r.error ? "E" : "F");
   }
 }
-console.log(`Modell ${MODEL} · Suche ${search.mode} · ${cases.length} Fälle × ${RUNS} Läufe`);
+console.log(`Modell ${PROVIDER}/${MODEL} · Suche ${search.mode} · ${cases.length} Fälle × ${RUNS} Läufe`);
 await Promise.all(Array.from({ length: Number(args.concurrency) }, worker));
 console.log("\n");
 

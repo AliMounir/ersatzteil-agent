@@ -1,16 +1,23 @@
-// Agenten-Schleife ohne Framework (OpenAI Responses API):
+// Agenten-Schleife ohne Framework (OpenAI-kompatible Chat-Completions-API):
 // Modell antwortet oder ruft Werkzeuge auf → Code führt aus → Ergebnis zurück → weiter.
+// Anbieter per .env wählbar (LLM_PROVIDER): DeepSeek (Standard) oder OpenAI – gleiche Schnittstelle.
 import OpenAI from "openai";
 import { randomUUID } from "node:crypto";
 import { ConversationState, TOOL_DEFS, type ToolExecutor } from "./tools.ts";
 
-type Response = OpenAI.Responses.Response;
-type InputItem = OpenAI.Responses.ResponseInputItem;
-type FunctionCall = OpenAI.Responses.ResponseFunctionToolCall;
-type CreateParams = OpenAI.Responses.ResponseCreateParamsNonStreaming;
+type Message = OpenAI.Chat.Completions.ChatCompletionMessageParam;
+type Completion = OpenAI.Chat.Completions.ChatCompletion;
+type CreateParams = OpenAI.Chat.Completions.ChatCompletionCreateParamsNonStreaming;
+type FunctionCall = OpenAI.Chat.Completions.ChatCompletionMessageFunctionToolCall;
 
-export const MODEL = process.env.OPENAI_MODEL ?? "gpt-6-luna";
-const EFFORT = (process.env.REASONING_EFFORT ?? "low") as OpenAI.ReasoningEffort;
+const PROVIDERS = {
+  deepseek: { baseURL: "https://api.deepseek.com", keyVar: "DEEPSEEK_API_KEY", model: "deepseek-chat", strict: false },
+  openai: { baseURL: undefined, keyVar: "OPENAI_API_KEY", model: "gpt-6-luna", strict: true },
+} as const;
+
+export const PROVIDER = (process.env.LLM_PROVIDER ?? "deepseek") as keyof typeof PROVIDERS;
+const CONFIG = PROVIDERS[PROVIDER] ?? PROVIDERS.deepseek;
+export const MODEL = process.env.LLM_MODEL ?? CONFIG.model;
 const MAX_STEPS = 8;
 
 export const SYSTEM_PROMPT = `Du bist der Ersatzteil-Assistent der Schwab Maschinenbau GmbH (fiktive Firma). Du beantwortest Anfragen von Händlern und Kunden zu Ersatzteilen, Preisen, Lieferzeiten und Service – auf Deutsch, per Sie.
@@ -23,6 +30,12 @@ Regeln:
 - Antworte kurz: höchstens drei Sätze, gesprochen klingend, ohne Aufzählungen. Wenn ein Werkzeug ein Feld "zum_vorlesen" liefert, übernimm diese Formulierung.
 - Nenne keine Werkzeugnamen und keine internen Feldnamen.`;
 
+/** Werkzeuge im Chat-Completions-Format. `strict` nur, wo der Anbieter es auf dem Standard-Endpunkt unterstützt. */
+const TOOLS: OpenAI.Chat.Completions.ChatCompletionFunctionTool[] = TOOL_DEFS.map((t) => ({
+  type: "function",
+  function: { name: t.name, description: t.description, parameters: t.parameters, ...(CONFIG.strict ? { strict: true } : {}) },
+}));
+
 export interface ToolCallTrace {
   name: string;
   input: unknown;
@@ -34,39 +47,29 @@ export interface ToolCallTrace {
 export interface TurnTrace {
   answer: string;
   toolCalls: ToolCallTrace[];
-  /** Status der letzten API-Antwort: "completed", "incomplete", … */
+  /** finish_reason der letzten Antwort: "stop", "tool_calls", "length", … */
   status: string | null;
   steps: number;
   latencyMs: number;
   usage: { input: number; output: number; cached: number };
 }
 
-export type CreateResponse = (params: CreateParams) => Promise<Response>;
+export type CreateCompletion = (params: CreateParams) => Promise<Completion>;
 
-export function openaiCreateResponse(client = new OpenAI()): CreateResponse {
-  return (params) => client.responses.create(params);
-}
-
-/** Text aller Assistenten-Nachrichten einer Antwort (ohne SDK-Hilfsfeld, damit es auch mit Fakes klappt). */
-export function outputText(response: Response): string {
-  return response.output
-    .flatMap((item) => (item.type === "message" ? item.content : []))
-    .map((part) => (part.type === "output_text" ? part.text : ""))
-    .join("")
-    .trim();
-}
-
-function isRefusal(response: Response): boolean {
-  return response.output.some((item) => item.type === "message" && item.content.some((p) => p.type === "refusal"));
+export function createLlmClient(): CreateCompletion {
+  const apiKey = process.env[CONFIG.keyVar];
+  if (!apiKey) throw new Error(`${CONFIG.keyVar} fehlt – Key in .env eintragen (LLM_PROVIDER=${PROVIDER}).`);
+  const client = new OpenAI({ apiKey, baseURL: CONFIG.baseURL });
+  return (params) => client.chat.completions.create(params);
 }
 
 export class Agent {
   readonly state: ConversationState;
-  /** Der komplette Verlauf. Die API ist zustandslos (store: false) – wir schicken ihn jedes Mal mit. */
-  private readonly input: InputItem[] = [];
+  /** Der komplette Verlauf – die API ist zustandslos, wir schicken ihn jedes Mal mit. */
+  private readonly messages: Message[] = [{ role: "system", content: SYSTEM_PROMPT }];
 
   constructor(
-    private readonly createResponse: CreateResponse,
+    private readonly createCompletion: CreateCompletion,
     private readonly executeTool: ToolExecutor,
     conversationId: string = randomUUID(),
   ) {
@@ -79,57 +82,49 @@ export class Agent {
       answer: "", toolCalls: [], status: null, steps: 0, latencyMs: 0,
       usage: { input: 0, output: 0, cached: 0 },
     };
-    this.input.push({ role: "user", content: userText });
+    this.messages.push({ role: "user", content: userText });
 
     for (let step = 0; step < MAX_STEPS; step++) {
       trace.steps = step + 1;
-      const response = await this.createResponse({
-        model: MODEL,
-        instructions: SYSTEM_PROMPT,
-        input: this.input,
-        tools: TOOL_DEFS,
-        reasoning: { effort: EFFORT },
-        max_output_tokens: 8000,
-        // Nichts bei OpenAI speichern (Datenschutz). Das verschlüsselte Reasoning geben wir selbst zurück.
-        store: false,
-        include: ["reasoning.encrypted_content"],
-      });
-      trace.status = response.status ?? null;
-      trace.usage.input += response.usage?.input_tokens ?? 0;
-      trace.usage.output += response.usage?.output_tokens ?? 0;
-      trace.usage.cached += response.usage?.input_tokens_details?.cached_tokens ?? 0;
+      const completion = await this.createCompletion({ model: MODEL, messages: this.messages, tools: TOOLS });
+      const choice = completion.choices[0];
+      if (!choice) throw new Error("Leere Antwort vom Modell");
+      const msg = choice.message;
+      trace.status = choice.finish_reason;
+      trace.usage.input += completion.usage?.prompt_tokens ?? 0;
+      trace.usage.output += completion.usage?.completion_tokens ?? 0;
+      trace.usage.cached += completion.usage?.prompt_tokens_details?.cached_tokens ?? 0;
 
-      // Alle Ausgabe-Items (Reasoning, Werkzeugaufrufe, Nachrichten) unverändert in den Verlauf übernehmen.
-      this.input.push(...(response.output as InputItem[]));
+      const calls = (msg.tool_calls ?? []).filter((c): c is FunctionCall => c.type === "function");
+      // Antwort des Modells (Text und/oder Werkzeugaufrufe) in den Verlauf übernehmen.
+      this.messages.push({ role: "assistant", content: msg.content ?? "", ...(calls.length ? { tool_calls: calls } : {}) });
 
-      if (isRefusal(response)) {
+      if (msg.refusal) {
         trace.answer = "Dabei kann ich leider nicht helfen. Soll ich einen Rückruf durch unser Serviceteam anlegen?";
         break;
       }
-
-      const calls = response.output.filter((item): item is FunctionCall => item.type === "function_call");
-      if (calls.length === 0 || response.status === "incomplete") {
-        trace.answer = outputText(response) || (response.status === "incomplete" ? "(Antwort abgeschnitten)" : "");
+      if (calls.length === 0 || choice.finish_reason === "length") {
+        trace.answer = (msg.content ?? "").trim() || (choice.finish_reason === "length" ? "(Antwort abgeschnitten)" : "");
         break;
       }
 
-      // Alle Werkzeugaufrufe dieses Schritts ausführen; jedes Ergebnis gehört über call_id zu seinem Aufruf.
+      // Alle Werkzeugaufrufe ausführen; jedes Ergebnis gehört über tool_call_id zu seinem Aufruf.
       for (const call of calls) {
         const t0 = performance.now();
         let args: unknown;
         let result: { content: string; isError?: boolean };
         try {
-          args = JSON.parse(call.arguments);
-          result = await this.executeTool(call.name, args, this.state);
+          args = JSON.parse(call.function.arguments || "{}");
+          result = await this.executeTool(call.function.name, args, this.state);
         } catch {
-          args = call.arguments;
+          args = call.function.arguments;
           result = { content: JSON.stringify({ error: "Argumente sind kein gültiges JSON" }), isError: true };
         }
         trace.toolCalls.push({
-          name: call.name, input: args, result: result.content,
+          name: call.function.name, input: args, result: result.content,
           isError: result.isError ?? false, ms: Math.round(performance.now() - t0),
         });
-        this.input.push({ type: "function_call_output", call_id: call.call_id, output: result.content });
+        this.messages.push({ role: "tool", tool_call_id: call.id, content: result.content });
       }
     }
 

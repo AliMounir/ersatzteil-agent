@@ -5,7 +5,7 @@ Grundregel: **Die KI redet, der Code entscheidet.** Kein Preis und keine Lieferz
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node 22](https://img.shields.io/badge/Node.js_22-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_Responses_API-412991?style=flat-square&logo=openai&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-DeepSeek_%7C_OpenAI-412991?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-12%2F12_gr%C3%BCn-16a34a?style=flat-square)
 ![Daten](https://img.shields.io/badge/Daten-fiktiv-64748b?style=flat-square)
 
@@ -24,22 +24,22 @@ Grundregel: **Die KI redet, der Code entscheidet.** Kein Preis und keine Lieferz
 
 ```mermaid
 flowchart LR
-    K([Kunde]) -->|Frage| A[Agent-Schleife<br/>OpenAI gpt-6-luna]
-    A -->|function_call| T{Werkzeuge<br/>deterministischer Code}
+    K([Kunde]) -->|Frage| A[Agent-Schleife<br/>DeepSeek / OpenAI]
+    A -->|tool_calls| T{Werkzeuge<br/>deterministischer Code}
     T --> S[search_parts<br/>BM25 + Vektor → RRF]
     T --> P[get_price<br/>Staffelpreis-Tabelle]
     T --> D[get_delivery<br/>Bestand & Lieferzeit]
     T --> R[create_callback<br/>idempotent]
     S & P & D --> DB[(Katalog + FAQ<br/>JSON · später Postgres/pgvector)]
-    T -->|function_call_output| A
+    T -->|Werkzeug-Ergebnis| A
     A -->|Antwort| K
 ```
 
 | Baustein | Umsetzung |
 |---|---|
-| Agent | Eigene Schleife über die **OpenAI Responses API** (kein Framework), Tool Calling mit `strict`-Schemas, `store: false` (keine Speicherung beim Anbieter) |
-| Modell | `gpt-6-luna`: klein, schnell und günstig. Die Werkzeuge erledigen die schwere Arbeit |
-| Suche | BM25 (eigene Implementierung) + `text-embedding-3-small` (256 Dim., vorab berechnet) → RRF. Optional lokal über Ollama |
+| Agent | Eigene Schleife über eine **OpenAI-kompatible Chat-Completions-API** (kein Framework). Der Anbieter wird per `.env` gewählt: **DeepSeek** (Standard) oder **OpenAI**, mit derselben Schnittstelle |
+| Modell | `deepseek-chat` bzw. `gpt-6-luna`: klein, schnell und günstig. Die Werkzeuge erledigen die schwere Arbeit |
+| Suche | BM25 (eigene Implementierung), optional ergänzt um Embeddings (OpenAI `text-embedding-3-small` oder lokal über Ollama) → RRF. Ohne Embeddings läuft reines BM25 |
 | Qualität | 20 Eval-Fälle × N Läufe, **Pflichtregeln per Code geprüft** + 12 Offline-Tests mit Fake-Modell |
 | Ausbau | [`db/schema.sql`](db/schema.sql): Postgres/Supabase mit pgvector, deutschem Volltext und RRF in SQL |
 
@@ -51,6 +51,7 @@ Details und Begründungen: [docs/architektur.md](docs/architektur.md)
 - **Hybrid statt nur Vektor.** Artikelnummern wie „A-1042“ findet nur der Volltext. Volltext versteht dafür keine Verneinung: Bei „Halter für dicke Acrylplatten“ setzt BM25 den falschen Halter vorne, weil in dessen Beschreibung „nicht geeignet für dicke Platten“ steht. Vektoren und das Modell, das die Beschreibungen liest, gleichen das aus. Ein Eval-Fall prüft genau das.
 - **Eigene Agenten-Schleife statt Framework.** Unter 100 Zeilen, vollständig nachvollziehbar und mit einem Fake-Modell ohne API-Key testbar.
 - **Code-Prüfungen statt LLM-Richter.** Pflichtregeln sind eindeutig prüfbar. Die wichtigste: **Jede Euro-Angabe in einer Antwort muss aus einem Werkzeugergebnis stammen.** Das ist eine automatische Halluzinationsprüfung für Preise.
+- **Anbieterunabhängig.** Das Sprachmodell ist austauschbar (DeepSeek, OpenAI, jeder OpenAI-kompatible Endpunkt). Die Demo läuft mit fiktiven Daten über DeepSeek. **Für echte Kundendaten** wäre ein EU-gehosteter Anbieter oder ein lokales Modell Pflicht (DSGVO). Der Wechsel ist eine Zeile in der `.env`.
 - **Kein Reranker.** Bei ~260 Artikeln bringt er wenig und kostet Latenz. Das ist für einen späteren Telefonagenten entscheidend.
 
 ## Messwerte
@@ -59,15 +60,15 @@ Details und Begründungen: [docs/architektur.md](docs/architektur.md)
 
 | Version | Änderung | Bestanden | Harte Verstöße | Median-Latenz | Kosten (60 Läufe) |
 |---|---|---|---|---|---|
-| v1 | Ausgangsversion, `gpt-6-luna`, effort `low` | _folgt_ | _folgt_ | _folgt_ | _folgt_ |
+| v1 | Ausgangsversion, `deepseek-chat`, reine BM25-Suche | _folgt_ | _folgt_ | _folgt_ | _folgt_ |
 
 ## Starten
 
 ```bash
 npm install
 npm test                    # 12 Offline-Tests, kein API-Key nötig
-cp .env.example .env        # OPENAI_API_KEY eintragen
-npm run embed               # Vektoren für die Hybrid-Suche berechnen (Cent-Bereich)
+cp .env.example .env        # DEEPSEEK_API_KEY eintragen (oder LLM_PROVIDER=openai + OPENAI_API_KEY)
+npm run embed               # optional: Vektoren für die Hybrid-Suche (OpenAI oder Ollama)
 npm run chat                # Chat im Terminal
 npm run eval -- --runs 3    # Eval-Suite gegen die echte API
 ```

@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type OpenAI from "openai";
-import { Agent, type CreateResponse } from "../src/agent.ts";
+import { Agent, type CreateCompletion } from "../src/agent.ts";
 import { buildRuntime } from "../src/runtime.ts";
 import { formatEuro, normalizeArticleNo, numberToGerman } from "../src/text.ts";
 import { ConversationState } from "../src/tools.ts";
@@ -89,26 +89,26 @@ test("Eval-Prüfungen: Euro-Angaben ohne Beleg werden erkannt", () => {
   assert.ok(invented.some((o) => !o.passed && o.hard));
 });
 
-// Fake-Modell: spielt die OpenAI Responses API nach Drehbuch nach (kein Netzwerk, keine Kosten).
-type FakeStep = { output: unknown[] };
+// Fake-Modell: spielt eine OpenAI-kompatible Chat-Completions-API nach Drehbuch nach (kein Netzwerk, keine Kosten).
+type FakeStep = { content?: string; tool_calls?: { id: string; name: string; arguments: string }[] };
 function fakeModel(script: FakeStep[]) {
-  const calls: OpenAI.Responses.ResponseCreateParamsNonStreaming[] = [];
-  const create: CreateResponse = async (params) => {
+  const calls: OpenAI.Chat.Completions.ChatCompletionCreateParamsNonStreaming[] = [];
+  const create: CreateCompletion = async (params) => {
     calls.push(structuredClone(params));
     const step = script[calls.length - 1]!;
+    const tool_calls = step.tool_calls?.map((t) => ({ id: t.id, type: "function", function: { name: t.name, arguments: t.arguments } }));
     return {
-      status: "completed", output: step.output,
-      usage: { input_tokens: 100, output_tokens: 20, input_tokens_details: { cached_tokens: 0 } },
-    } as unknown as OpenAI.Responses.Response;
+      choices: [{ index: 0, finish_reason: tool_calls ? "tool_calls" : "stop", message: { role: "assistant", content: step.content ?? null, refusal: null, tool_calls } }],
+      usage: { prompt_tokens: 100, completion_tokens: 20, total_tokens: 120 },
+    } as unknown as OpenAI.Chat.Completions.ChatCompletion;
   };
   return { create, calls };
 }
-const say = (text: string) => ({ type: "message", role: "assistant", content: [{ type: "output_text", text }] });
 
 test("Agenten-Schleife mit Fake-Modell: Werkzeug ausführen, dann antworten", async () => {
   const { create, calls } = fakeModel([
-    { output: [{ type: "function_call", call_id: "call_1", name: "get_price", arguments: JSON.stringify({ article_no: "A-1042", quantity: 120 }) }] },
-    { output: [say("Bei einhundertzwanzig Stück kostet der Halter vier Euro zwanzig pro Stück.")] },
+    { tool_calls: [{ id: "call_1", name: "get_price", arguments: JSON.stringify({ article_no: "A-1042", quantity: 120 }) }] },
+    { content: "Bei einhundertzwanzig Stück kostet der Halter vier Euro zwanzig pro Stück." },
   ]);
   const agent = new Agent(create, executeTool, "fake");
   const t = await agent.send("Was kostet A-1042 bei 120 Stück?");
@@ -117,23 +117,23 @@ test("Agenten-Schleife mit Fake-Modell: Werkzeug ausführen, dann antworten", as
   assert.match(t.toolCalls[0]!.result, /4,20 €/);
   assert.equal(t.steps, 2);
   assert.match(t.answer, /vier Euro zwanzig/);
-  // Der zweite API-Aufruf enthält das Werkzeugergebnis, verknüpft über dieselbe call_id.
-  const last = (calls[1]!.input as { type?: string; call_id?: string }[]).at(-1)!;
-  assert.equal(last.type, "function_call_output");
-  assert.equal(last.call_id, "call_1");
-  assert.equal(calls[0]!.store, false);
+  // Der zweite API-Aufruf enthält das Werkzeugergebnis als "tool"-Nachricht mit derselben tool_call_id.
+  const msgs = calls[1]!.messages as { role: string; tool_call_id?: string }[];
+  assert.equal(msgs[0]!.role, "system");
+  assert.equal(msgs.at(-1)!.role, "tool");
+  assert.equal(msgs.at(-1)!.tool_call_id, "call_1");
   assert.ok(catalog.parts.length > 200);
 });
 
 test("Agenten-Schleife: kaputtes JSON in den Argumenten wird als Fehler zurückgemeldet", async () => {
   const { create, calls } = fakeModel([
-    { output: [{ type: "function_call", call_id: "call_x", name: "get_price", arguments: "{kaputt" }] },
-    { output: [say("Entschuldigung, wie viele Stück brauchen Sie?")] },
+    { tool_calls: [{ id: "call_x", name: "get_price", arguments: "{kaputt" }] },
+    { content: "Entschuldigung, wie viele Stück brauchen Sie?" },
   ]);
   const t = await new Agent(create, executeTool, "fake2").send("Preis?");
   assert.equal(t.toolCalls[0]!.isError, true);
-  const out = (calls[1]!.input as { type?: string; output?: string }[]).at(-1)!;
-  assert.match(out.output!, /kein gültiges JSON/);
+  const last = (calls[1]!.messages as { content?: string }[]).at(-1)!;
+  assert.match(String(last.content), /kein gültiges JSON/);
 });
 
 test("Daten: alle Preise haben höchstens 2 Nachkommastellen (keine Float-Artefakte)", () => {

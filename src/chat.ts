@@ -1,14 +1,14 @@
 // Interaktiver Chat im Terminal: npm run chat
 import "./env.ts";
 import { createInterface } from "node:readline/promises";
-import { Agent, MODEL, openaiCreateResponse } from "./agent.ts";
+import { Agent, MODEL, PROVIDER, createLlmClient } from "./agent.ts";
 import { buildRuntime } from "./runtime.ts";
 
 const { search, executeTool } = buildRuntime();
-const agent = new Agent(openaiCreateResponse(), executeTool);
+const agent = new Agent(createLlmClient(), executeTool);
 const rl = createInterface({ input: process.stdin, output: process.stdout });
 
-console.log(`Ersatzteil-Assistent (Modell ${MODEL}, Suche: ${search.mode}). Beenden mit "exit".\n`);
+console.log(`Ersatzteil-Assistent (${PROVIDER}/${MODEL}, Suche: ${search.mode}). Beenden mit "exit".\n`);
 for (;;) {
   const text = (await rl.question("Sie: ")).trim();
   if (!text || text === "exit") break;
