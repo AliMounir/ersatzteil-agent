@@ -49,7 +49,8 @@ test("get_price: Staffelpreis, Gesamtpreis, nächste Staffel", async () => {
   assert.match(r.zum_vorlesen, /vier Euro zwanzig/);
   const r40 = JSON.parse((await executeTool("get_price", { article_no: "a1042", quantity: 40 }, state)).content);
   assert.equal(r40.stueckpreis, "5,10 €");
-  assert.match(r40.naechste_staffel, /^Ab 50 Stück: 4,60 €/);
+  assert.match(r40.naechste_staffel.text, /^Ab 50 Stück: 4,60 €/);
+  assert.equal(r40.naechste_staffel.zum_vorlesen, "Ab fünfzig Stück kostet es vier Euro sechzig pro Stück.");
 });
 
 test("get_price: unbekannter Artikel liefert keinen Preis", async () => {
@@ -77,6 +78,10 @@ test("Eval-Prüfungen: Euro-Angaben ohne Beleg werden erkannt", () => {
   assert.deepEqual(euroMentions("Das kostet 4,20 € pro Stück, also 504,00 €."), ["4,20", "504"]);
   assert.ok(euroMentions("Das kostet vier Euro zwanzig.").includes("vier Euro zwanzig"));
   assert.equal(countSentences("Der Preis ist 4,20 € zzgl. MwSt. pro Stück. Lieferung in zwei Tagen."), 2);
+  // Kein Fehlalarm: "netto" ist kein Cent-Betrag; Zahlwörter werden in Bausteine zerlegt.
+  assert.deepEqual(euroMentions("zusammen vierhundertzwanzig Euro netto zzgl. MwSt."), ["vierhundertzwanzig Euro"]);
+  assert.deepEqual(euroMentions("Das sind zweihundertsechsundsiebzig Euro."), ["zweihundertsechsundsiebzig Euro"]);
+  assert.deepEqual(euroMentions("Ab fünfzig Stück pro Euro Umsatz"), []);
 
   const c: EvalCase = { id: "x", beschreibung: "", turns: ["?"], checks: [] };
   const trace = (answer: string, result = "") => ({

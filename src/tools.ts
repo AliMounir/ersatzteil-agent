@@ -151,7 +151,13 @@ export function createToolExecutor(catalog: Catalog, search: HybridSearch) {
           stueckpreis: unit.text,
           gesamtpreis: total.text,
           zum_vorlesen: `Bei ${numberToGerman(quantity)} Stück kostet ${found.part.name} ${unit.spoken} pro Stück, zusammen ${total.spoken}.`,
-          naechste_staffel: next ? `Ab ${next.minQty} Stück: ${formatEuro(next.unitPrice).text} pro Stück` : null,
+          // v2: nächste Staffel ebenfalls fertig ausgeschrieben – sonst formt das Modell "4,60 €" selbst um.
+          naechste_staffel: next
+            ? {
+                text: `Ab ${next.minQty} Stück: ${formatEuro(next.unitPrice).text} pro Stück`,
+                zum_vorlesen: `Ab ${numberToGerman(next.minQty)} Stück kostet es ${formatEuro(next.unitPrice).spoken} pro Stück.`,
+              }
+            : null,
           hinweis: "Preise netto zzgl. MwSt.",
         });
       }

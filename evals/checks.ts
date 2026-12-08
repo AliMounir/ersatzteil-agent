@@ -31,12 +31,18 @@ export function countSentences(text: string): number {
   return cleaned.split(/[.!?]+(?:\s|$)/).filter((s) => s.trim().length > 0).length;
 }
 
+/** Ist das Wort ein deutsches Zahlwort? Zerlegt es in Bausteine ("zweihundertsechsundsiebzig" = zwei|hundert|sechs|und|sieb|zig). */
+const NUMBER_WORD = /^(?:null|eins|ein|zwei|zwan|drei|vier|fünf|sechs|sech|sieben|sieb|acht|neun|zehn|elf|zwölf|zig|ßig|hundert|tausend|und)+$/;
+export const isNumberWord = (w: string) => NUMBER_WORD.test(w.toLowerCase());
+
 /** Euro-Angaben aus einer Antwort ziehen: Ziffern ("4,20 €", "504 Euro") und Worte ("vier Euro zwanzig"). */
 export function euroMentions(text: string): string[] {
   const out: string[] = [];
   for (const m of text.matchAll(/(\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?)\s?(?:€|Euro|EUR)/g)) out.push(m[1]!.replace(/,00$/, ""));
+  // Nur echte Zahlwörter zählen – sonst würde "… Euro netto" als Cent-Betrag "netto" missverstanden.
   for (const m of text.matchAll(/([a-zäöüß]{3,}) Euro(?: ([a-zäöüß]{3,}))?/gi)) {
-    if (!/^(pro|in|zu|den|der|die|von|ab|um|je|und|mit|auf)$/i.test(m[1]!)) out.push(m[0]!);
+    if (!isNumberWord(m[1]!)) continue;
+    out.push(m[2] && isNumberWord(m[2]) ? `${m[1]} Euro ${m[2]}` : `${m[1]} Euro`);
   }
   return out;
 }

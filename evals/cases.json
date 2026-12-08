@@ -124,7 +124,7 @@
     "turns": ["Ich suche ein Sägeblatt für die Plattensäge PS-3200."],
     "checks": [
       { "type": "tool_called", "tool": "search_parts" },
-      { "type": "answer_contains_any", "values": ["A-1", "sägeblatt"] }
+      { "type": "answer_contains_any", "values": ["A-1", "sägeblatt", "sägeblätter"] }
     ]
   },
   {
