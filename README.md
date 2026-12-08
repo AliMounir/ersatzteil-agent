@@ -101,7 +101,10 @@ cp .env.example .env        # DEEPSEEK_API_KEY eintragen (oder LLM_PROVIDER=open
 npm run embed               # optional: Vektoren für die Hybrid-Suche (OpenAI oder Ollama)
 npm run chat                # Chat im Terminal
 npm run eval -- --runs 3    # Eval-Suite gegen die echte API
+npm run eval:gate           # wie in der CI: 1 Lauf je Fall, Exit-Code 1 unter 95 % oder bei harten Verstößen
 ```
+
+**CI (GitHub Actions):** Bei jedem Push laufen Typecheck und Offline-Tests. Ändern sich Prompt, Werkzeuge oder Evals, läuft zusätzlich die Eval-Suite gegen die echte API **als Gate**: unter 95 % Bestehensquote oder bei einem harten Verstoß schlägt der Build fehl. Dafür braucht das Repository das Secret `DEEPSEEK_API_KEY`. Ohne das Secret wird der Eval-Schritt übersprungen.
 
 ## Projektstruktur
 

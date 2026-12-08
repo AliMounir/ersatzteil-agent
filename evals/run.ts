@@ -1,5 +1,6 @@
 // Eval-Lauf: jeder Fall N-mal (Sprachmodelle antworten nicht jedes Mal gleich) → Bestehensquote je Fall und gesamt.
-// Aufruf: npm run eval -- --runs 3 [--case preis-staffel-120] [--concurrency 4]
+// Aufruf: npm run eval -- --runs 3 [--case preis-staffel-120] [--concurrency 4] [--gate 0.95]
+// --gate: CI-Gate. Exit-Code 1, wenn die Bestehensquote darunter liegt oder es harte Verstöße gibt.
 // Achtung: Jeder Lauf ruft die LLM-API auf (DeepSeek oder OpenAI) und kostet Geld – bei kleinen Modellen Cent-Beträge.
 import "../src/env.ts";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -13,6 +14,7 @@ const { values: args } = parseArgs({
     runs: { type: "string", default: "3" },
     case: { type: "string" },
     concurrency: { type: "string", default: "4" },
+    gate: { type: "string" },
   },
 });
 const RUNS = Number(args.runs);
@@ -106,3 +108,14 @@ mkdirSync("evals/results", { recursive: true });
 const file = `evals/results/${new Date().toISOString().replace(/[:.]/g, "-")}_${MODEL}.json`;
 writeFileSync(file, JSON.stringify({ model: MODEL, searchMode: search.mode, runs: RUNS, ok, total, hardTotal, tokIn, tokOut, cost, results }, null, 2));
 console.log(`\nErgebnis gespeichert: ${file}`);
+
+if (args.gate !== undefined) {
+  const minRate = Number(args.gate);
+  const rate = ok / Math.max(1, total);
+  if (rate < minRate || hardTotal > 0) {
+    console.error(`\nGATE FEHLGESCHLAGEN: ${(100 * rate).toFixed(1)} % < ${(100 * minRate).toFixed(0)} % oder ${hardTotal} harte Verstöße`);
+    process.exitCode = 1;
+  } else {
+    console.log(`\nGate bestanden: ${(100 * rate).toFixed(1)} % ≥ ${(100 * minRate).toFixed(0)} %, keine harten Verstöße`);
+  }
+}
